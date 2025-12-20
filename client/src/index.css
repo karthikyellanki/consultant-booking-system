@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  background-color: #121212;
+  color: #eaeaea;
+  font-family: Arial, sans-serif;
+}
+
+input {
+  margin: 5px;
+  padding: 6px 8px;
+  border-radius: 4px;
+  border: 1px solid #444;
+  background-color: #1e1e1e;
+  color: white;
+}
+
+button {
+  margin: 5px;
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  background-color: #4caf50;
+  color: black;
+  font-weight: bold;
+}
+
+button:disabled {
+  background-color: #555;
+  cursor: not-allowed;
+}
+
+hr {
+  margin: 20px 0;
+  border-color: #333;
+}
+
+.card {
+  background-color: #1e1e1e;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 6px;
+}
