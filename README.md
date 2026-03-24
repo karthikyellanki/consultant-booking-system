@@ -180,3 +180,4 @@ Double booking prevention
 ✅ Status
 
 This project implements a complete Fiverr-style booking MVP with clean architecture, persistence, validation, and a polished UI, suitable for rapid production evaluation.
+<!-- Edited by Karthik -->
